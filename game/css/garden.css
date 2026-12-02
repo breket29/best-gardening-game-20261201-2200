@@ -1,0 +1,33 @@
+/* garden.css — page chrome around the Sunpatch Garden canvas. The game itself
+   is drawn on the canvas; this file only centers it and paints the page. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #2e5028;
+  overflow: hidden;
+}
+
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#garden-canvas {
+  display: block;
+  background: #cdeec2;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+
+.noscript {
+  color: #fff8e7;
+  font: 16px sans-serif;
+  text-align: center;
+  padding: 2rem;
+}
